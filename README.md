@@ -3,8 +3,6 @@
 ### A fair, open marketplace for DevOps, Cloud & Backend Engineers  
 **Engineering work is earned — not bought.**
 
----
-
 ## 📜 The InfraGuild Manifesto
 
 ### 1️⃣ Engineering Work Is Earned, Not Bought
@@ -12,14 +10,12 @@ We believe technical work should be awarded based on **skill, experience, and re
 
 We reject pay-to-win systems that prioritize budgets over ability.
 
----
 
 ### 2️⃣ No Race to the Bottom
 Traditional freelancing platforms incentivize underbidding and paid visibility, not quality.
 
 InfraGuild is built to **reward expertise, professionalism, and long-term value**.
 
----
 
 ### 3️⃣ Code Is the Resume
 Your work speaks louder than marketing copy.
@@ -31,7 +27,6 @@ Your work speaks louder than marketing copy.
 
 These are the signals that matter.
 
----
 
 ### 4️⃣ Zero Pay-to-Win — Forever
 InfraGuild will **never** allow:
@@ -41,7 +36,6 @@ InfraGuild will **never** allow:
 
 Money must never influence who gets discovered.
 
----
 
 ### 5️⃣ Transparent Meritocracy
 Our ranking and discovery logic is **fully open-source**.
@@ -53,7 +47,6 @@ You will always know:
 
 No black boxes. No hidden rules.
 
----
 
 ### 6️⃣ Built by Builders, for Builders
 InfraGuild is an **open-source platform**.
@@ -65,7 +58,6 @@ If you disagree with a feature:
 
 The community shapes the platform.
 
----
 
 ### 7️⃣ Client-Funded, Engineer-First
 Engineers should not pay to access work.
@@ -76,7 +68,6 @@ Engineers should not pay to access work.
 
 Companies fund the platform — not the talent.
 
----
 
 ## 🎯 Our Focus (Initial Scope)
 
@@ -90,7 +81,6 @@ InfraGuild starts with high-signal technical roles:
 
 We believe focus creates quality.
 
----
 
 ## 🧱 Current Status
 
@@ -100,9 +90,8 @@ Planned milestones:
 - Public roadmap  
 - Open ranking algorithm  
 - MVP profile system (GitHub-first)  
-- Job board without bidding  
-
----
+- Job board without bidding
+  
 
 ## 🤝 Get Involved
 
@@ -117,7 +106,6 @@ If this resonates with you:
 - 🧵 Join the discussion
 - 🛠️ Contribute ideas or code
 
----
 
 ## 📬 Contact
 
@@ -126,7 +114,6 @@ Project initiator: **Eregbene Benedict**
 🌐 GitHub: https://github.com/eregbene  
 🔗 LinkedIn: https://www.linkedin.com/in/eregbene/
 
----
 
 > InfraGuild is not a freelancing platform.
 >  
